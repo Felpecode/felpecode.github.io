@@ -21,6 +21,7 @@ h1{
         justify-content: center;
         background-color: lightgray;
         border: 3px solid black;
+        cursor: pointer
         
 }
 #div1{
