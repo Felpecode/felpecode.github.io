@@ -1,3 +1,11 @@
-h1{
-  
+body{
+    font-family: ""Montserrat", Arial, Helvetica, sans-serif";
 }
+h1{
+        background-color:blue;
+        color:white;
+        text-align: center;
+}
+#h2i{
+        text-align: center;
+    }
