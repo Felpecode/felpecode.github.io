@@ -9,3 +9,8 @@ h1{
 #h2i{
         text-align: center;
     }
+.btni{
+        padding: 40px;
+        width: 100px;
+        font-size: auto
+}
